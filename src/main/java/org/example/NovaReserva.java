@@ -485,6 +485,8 @@ public class NovaReserva extends javax.swing.JFrame {
                             gerenciador.gerarProximoId()
                     )
             );
+            
+            dispose();
 
         } catch (Exception ex) {
 
